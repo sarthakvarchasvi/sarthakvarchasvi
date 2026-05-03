@@ -31,7 +31,7 @@ Former intern at **DRDO CAIR, Bengaluru** under Dr. Sumit Veerwal — 3D reconst
 **Target specs:** 150m depth · 30-day endurance · GPS-denied  
 **Stack:** DVL + IMU + Depth Sensing · Sawtooth dive pattern  
 **Status:** 🔴 Active development  
-*In MoU discussions with NIOT Chennai*
+*Maritime surveillance · Exploring underwater recharging for persistent deployment*
 
 </td>
 <td width="50%">
@@ -49,20 +49,12 @@ Former intern at **DRDO CAIR, Bengaluru** under Dr. Sumit Veerwal — 3D reconst
 
 ### 🛰️ CubeSat LEO Mission
 **Class:** 3U/6U · Sun-synchronous LEO · 400–600km  
-**USP:** Onboard change-detection → transmit only deltas  
+**USP:** Onboard change-detection → transmit only delta regions  
 **Payloads:** RF Scatterometer + AI reconstruction · Cosmic ray detector  
-**Status:** 🟡 Proposal stage
+**Phase roadmap:** RF scatterometer → miniaturised SAR  
+**Status:** 🟡 Proposal & team formation stage
 
 </td>
-<td width="50%">
-
-### 🤖 VITSAT Student Satellite
-**Goal:** VIT Chennai's first student-designed LEO satellite  
-**Role:** Founding Project Lead  
-**Status:** 🟡 Team formation & design phase
-
-</td>
-</tr>
 </table>
 
 ---
